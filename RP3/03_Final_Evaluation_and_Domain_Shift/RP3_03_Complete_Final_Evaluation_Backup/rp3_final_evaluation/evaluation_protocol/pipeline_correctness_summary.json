@@ -1,0 +1,11 @@
+{
+  "protocol_integrity_passed": true,
+  "basic_metric_tests_passed": 6,
+  "duplicate_matching_passed": true,
+  "crowd_matching_passed": true,
+  "maximum_detection_tests_passed": 2,
+  "ignored_region_tests_passed": 5,
+  "image_specific_filtering_passed": true,
+  "empty_prediction_support": true,
+  "actual_model_inference_performed": false
+}

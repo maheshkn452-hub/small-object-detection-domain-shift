@@ -1,0 +1,5 @@
+Experiment,Description,Adaptive_Scaling,Preservation,Mosaic,Translation,Input_Size
+RP3-E2,Proposed SAA,True,True,0.0,0.1,960
+RP3-E3,Without C2,False,True,0.0,0.1,960
+RP3-E4,Without C3,True,False,0.0,0.1,960
+RP3-E5,Matched conventional baseline,False,False,0.0,0.1,960

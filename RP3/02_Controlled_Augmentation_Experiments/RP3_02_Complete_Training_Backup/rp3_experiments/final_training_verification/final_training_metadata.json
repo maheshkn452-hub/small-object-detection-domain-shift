@@ -1,0 +1,14 @@
+{
+    "Created_UTC": "2026-11-26T00:41:39.061641+00:00",
+    "Research_Project": "RP3",
+    "Completed_Experiments": 6,
+    "Completed_Epochs": 180,
+    "Verified_Trained_Checkpoints": 12,
+    "Common_Initial_Model_State": true,
+    "Common_Training_Dataset": true,
+    "Formal_Training_Completed": true,
+    "Total_Formal_Training_Hours": 5.9088,
+    "Dataset_Included_In_This_Backup": false,
+    "Notebook_Included_In_This_Backup": false,
+    "Final_Detection_Evaluation_Completed": false
+}

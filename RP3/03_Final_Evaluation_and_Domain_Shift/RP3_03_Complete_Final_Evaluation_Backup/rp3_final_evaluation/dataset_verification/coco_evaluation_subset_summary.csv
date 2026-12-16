@@ -1,0 +1,4 @@
+Subset,Images,Description
+full_validation,5000,Primary cross-domain evaluation using all validation images
+bbox_small_focused,1024,Images containing at least one individual target object with bounding-box area < 1024
+original_area_small_focused,1231,Images containing at least one individual target object with original COCO area < 1024

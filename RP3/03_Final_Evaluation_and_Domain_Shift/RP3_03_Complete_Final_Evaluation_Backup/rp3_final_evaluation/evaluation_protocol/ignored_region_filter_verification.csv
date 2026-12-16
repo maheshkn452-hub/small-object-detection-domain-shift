@@ -1,0 +1,6 @@
+Test,Expected_IoD,Observed_IoD,Expected_Removal,Observed_Removal,Passed
+No intersection,0.0,0.0,False,False,True
+Below threshold,0.4,0.4,False,False,True
+Exactly at threshold,0.5,0.5,True,True,True
+Above threshold,0.6,0.6,True,True,True
+Fully inside ignored region,1.0,1.0,True,True,True

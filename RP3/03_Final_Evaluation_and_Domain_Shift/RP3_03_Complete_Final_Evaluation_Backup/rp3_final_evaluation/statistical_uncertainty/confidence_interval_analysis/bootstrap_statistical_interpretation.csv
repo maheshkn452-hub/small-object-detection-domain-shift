@@ -1,0 +1,5 @@
+Analysis,Total_Contrasts,Positive_Differences,Negative_Differences,Inconclusive_Differences,Multiple_Comparison_Adjustment
+Paired_Experimental,22,10,0,12,False
+Factorial_Effects,6,0,0,6,False
+Domain_Robustness,22,5,0,17,False
+Paired_Classwise,132,47,3,82,False

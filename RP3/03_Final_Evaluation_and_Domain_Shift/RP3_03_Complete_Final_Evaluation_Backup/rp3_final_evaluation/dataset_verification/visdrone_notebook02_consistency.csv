@@ -1,0 +1,4 @@
+Metric,Notebook_02_Reference,Notebook_03_Observed,Difference,Count_Matches
+Validation images,548,548,0,True
+Target annotations,35207,35207,0,True
+Small-object annotations,24714,24714,0,True

@@ -1,0 +1,13 @@
+Category_ID,Category_Name,Annotations,Target_Category
+0,ignored regions,1378,False
+1,pedestrian,8844,True
+2,people,5125,True
+3,bicycle,1287,True
+4,car,14064,True
+5,van,1975,False
+6,truck,750,True
+7,tricycle,1045,False
+8,awning-tricycle,532,False
+9,bus,251,True
+10,motor,4886,True
+11,others,32,False

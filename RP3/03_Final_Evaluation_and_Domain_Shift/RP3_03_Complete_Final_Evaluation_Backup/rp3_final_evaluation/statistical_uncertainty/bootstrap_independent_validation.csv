@@ -1,0 +1,3 @@
+Dataset,Experiment,Sampled_Images,Unique_Original_Images,Reindexed_Images,Reindexed_Annotations,Reindexed_Predictions,Cached_APsmall,Independent_APsmall,Absolute_Error,Runtime_Seconds,Verification_Passed
+VisDrone,E0,117,60,117,7768,63231,0.14070579588283916,0.14070579588283913,2.7755575615628914e-17,6.011956338001255,True
+COCO,E0,502,250,502,1515,74673,0.020035267785979267,0.020035267785979267,0.0,6.255504348000613,True

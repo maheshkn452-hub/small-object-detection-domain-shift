@@ -1,0 +1,15 @@
+Limitation_ID,Limitation,Description,Future_Research
+L01,Single training seed,Each configuration was trained using one seed. Between-training-run variability is not estimated.,Repeat training with multiple independent seeds.
+L02,Checkpoint selection,VisDrone validation data were used during checkpoint selection and subsequent evaluation.,Use an independent source-domain test population.
+L03,Bootstrap uncertainty,Image-level bootstrap intervals are conditional on the trained checkpoints and assume image-level resampling is appropriate.,Combine repeated training with grouped resampling where image dependence can be identified.
+L04,Within-split duplicate images,Identical image files were retained within individual dataset splits. These may affect effective sample independence and weighting.,Investigate duplicate-aware dataset preparation and sensitivity analysis.
+L05,Pretraining exposure,"COCO was not used for RP3 fine-tuning, but possible exposure during original YOLO pretraining cannot be excluded.",Evaluate additional independently collected target-domain datasets.
+L06,Evaluation harmonisation,"The evaluation uses six shared categories, bounding-box area and a harmonised COCO-style protocol rather than official benchmark scores.",Complement the harmonised evaluation with dataset-specific official protocols.
+L07,Augmentation implementation differences,"E1 uses conventional framework augmentation, whereas E2-E5 use a matched custom implementation.",Conduct additional fully matched conventional augmentation comparisons.
+L08,Identity fallback,High final preservation may partly result from rejecting transformations and returning to the original image.,Investigate preservation-aware augmentation that maintains transformation diversity.
+L09,Supplementary population selection,Small-focused COCO subsets overlap the full validation population and exclude some negative images. Their AP values are not independent replications.,Retain full-population evaluation as primary and test additional independent populations.
+L10,Multiple statistical comparisons,Individual confidence intervals are not adjusted for multiple comparisons.,Predefine confirmatory contrasts and apply appropriate multiplicity control.
+L11,Architecture and dataset scope,The research evaluates YOLOv8n using one source dataset and one target dataset.,Evaluate additional architectures and domains.
+L12,Baseline preprocessing equivalence,A small preprocessing discrepancy was observed between baseline and custom identity processing during earlier verification.,Establish exact preprocessing equivalence before additional controlled comparisons.
+L13,Augmentation sampling,The quantitative augmentation experiment uses a balanced sample of 300 training images rather than the natural training-density distribution.,Repeat the analysis using population-weighted or full-training-set augmentation evaluation.
+L14,Domain-shift interpretation,"Cross-dataset performance differences may reflect object density, class composition, object size, annotation conventions and visual appearance.",Isolate individual domain-shift factors through additional controlled experiments.

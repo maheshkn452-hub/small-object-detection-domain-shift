@@ -1,0 +1,1 @@
+Image,Line,X,Y,Width,Height,Score,Category_ID,Truncation,Occlusion,BBox_Area,File_Name,Image_Width,Image_Height,X1,Y1,X2,Y2,Out_Of_Bounds,Clipped_X1,Clipped_X2,Clipped_Y1,Clipped_Y2,Clipped_Width,Clipped_Height,Valid_After_Clipping,Clipped_Area,Area_Changed

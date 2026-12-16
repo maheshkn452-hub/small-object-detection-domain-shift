@@ -1,0 +1,17 @@
+Metric,Outcome,Contrast,Effect_pp,Direction,Statistical_Significance
+APsmall,VisDrone performance,Average_Adaptive_Effect,-0.05932288875072533,Negative,Not established
+APsmall,VisDrone performance,Average_Preservation_Effect,0.3281401527353891,Positive,Not established
+APsmall,VisDrone performance,Combined_Contribution,0.26881726398466377,Positive,Not established
+APsmall,VisDrone performance,Interaction_Effect,-0.25983245500339613,Negative,Not established
+APsmall,COCO performance,Average_Adaptive_Effect,-0.057454839637917754,Negative,Not established
+APsmall,COCO performance,Average_Preservation_Effect,-0.10723615625899319,Negative,Not established
+APsmall,COCO performance,Combined_Contribution,-0.16469099589691094,Negative,Not established
+APsmall,COCO performance,Interaction_Effect,0.22575568033992122,Positive,Not established
+APsmall,Domain gap,Average_Adaptive_Effect,-0.001868049112806247,Negative,Not established
+APsmall,Domain gap,Average_Preservation_Effect,0.4353763089943792,Positive,Not established
+APsmall,Domain gap,Combined_Contribution,0.4335082598815738,Positive,Not established
+APsmall,Domain gap,Interaction_Effect,-0.48558813534332046,Negative,Not established
+APsmall,Cross-domain retention,Average_Adaptive_Effect,-0.299694555248772,Negative,Not established
+APsmall,Cross-domain retention,Average_Preservation_Effect,-1.3654384517380098,Negative,Not established
+APsmall,Cross-domain retention,Combined_Contribution,-1.6651330069867818,Negative,Not established
+APsmall,Cross-domain retention,Interaction_Effect,2.052565344013974,Positive,Not established

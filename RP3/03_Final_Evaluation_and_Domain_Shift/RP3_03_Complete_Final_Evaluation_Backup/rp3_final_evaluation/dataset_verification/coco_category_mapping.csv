@@ -1,0 +1,7 @@
+YOLO_Class_ID,COCO_Category_ID,Class_Name,Mapping_Verified
+0,1,person,True
+1,2,bicycle,True
+2,3,car,True
+3,4,motorcycle,True
+4,6,bus,True
+5,8,truck,True

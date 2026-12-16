@@ -1,0 +1,9 @@
+Contrast,Formula,Weight_E2,Weight_E3,Weight_E4,Weight_E5
+Adaptive_With_Preservation,E2 - E3,1.0,-1.0,0.0,0.0
+Adaptive_Without_Preservation,E4 - E5,0.0,0.0,1.0,-1.0
+Preservation_With_Adaptive,E2 - E4,1.0,0.0,-1.0,0.0
+Preservation_Without_Adaptive,E3 - E5,0.0,1.0,0.0,-1.0
+Combined_Contribution,E2 - E5,1.0,0.0,0.0,-1.0
+Average_Adaptive_Effect,((E2 - E3) + (E4 - E5)) / 2,0.5,-0.5,0.5,-0.5
+Average_Preservation_Effect,((E2 - E4) + (E3 - E5)) / 2,0.5,0.5,-0.5,-0.5
+Interaction_Effect,E2 - E3 - E4 + E5,1.0,-1.0,-1.0,1.0

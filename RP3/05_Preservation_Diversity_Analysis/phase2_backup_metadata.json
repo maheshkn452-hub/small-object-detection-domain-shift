@@ -1,0 +1,118 @@
+{
+    "research_project": "RP3",
+    "phase": "Phase 2 \u2014 Preservation and Diversity",
+    "status": "Completed",
+    "completed_tasks": [
+        "2.1 E1 small-object preservation",
+        "2.2 Augmentation intensity and diversity",
+        "2.3 Preservation constraint level analysis"
+    ],
+    "reference_images": 300,
+    "original_small_object_exposures": 28002,
+    "constraint_configurations": [
+        "E4-Unconstrained",
+        "SAA-P50",
+        "SAA-P70",
+        "SAA-P80",
+        "E2-P90"
+    ],
+    "reconstructed_constraint_evaluations": 4500,
+    "research_files": 18,
+    "original_size_bytes": 1882128,
+    "additional_augmentation": false,
+    "additional_model_training": false,
+    "additional_model_inference": false,
+    "original_research_integrity_verified": true,
+    "file_inventory": [
+        {
+            "file": "augmentation_diversity/augmentation_diversity_by_density.csv",
+            "size_bytes": 2830,
+            "sha256": "381327305db49441bb127c35a056b8188660cad148d87302d2bb04f383f6ed0b"
+        },
+        {
+            "file": "augmentation_diversity/augmentation_diversity_summary.csv",
+            "size_bytes": 1249,
+            "sha256": "0b2351dd23c93f5011e5b48c131f6a79ee4b3e20306515c8c3b36c849d67ed5a"
+        },
+        {
+            "file": "augmentation_diversity/augmentation_scale_records.csv",
+            "size_bytes": 581518,
+            "sha256": "fdbad0f948777f0a9a3d45ed552067a1626ddddd4220f2c00b1bf9e368328a88"
+        },
+        {
+            "file": "augmentation_diversity/final_scaling_diversity.png",
+            "size_bytes": 83581,
+            "sha256": "5cda12f98440d5fa357ac768b19aa5124d445ccb0cd60cc7d077aa3000bdf768"
+        },
+        {
+            "file": "augmentation_diversity/preservation_diversity_comparison.csv",
+            "size_bytes": 664,
+            "sha256": "c185e4bb92bd229706ea7698c4441edde749ec08e79db9d9bae930710108e30a"
+        },
+        {
+            "file": "augmentation_diversity/preservation_diversity_tradeoff.png",
+            "size_bytes": 106370,
+            "sha256": "1ad674cc9ef5a3404d542cb5add74d1603869d5e6597954f683a9e79921704ca"
+        },
+        {
+            "file": "constraint_level_analysis/constraint_analysis_metadata.json",
+            "size_bytes": 684,
+            "sha256": "36eccd10ca9242d8513d439df6d2ab004432254d199dd9e2625cd6746beb2c24"
+        },
+        {
+            "file": "constraint_level_analysis/constraint_comparison_with_e2.csv",
+            "size_bytes": 679,
+            "sha256": "3cb2f4cc4fa4151a5236956c52485b8fbb291a0bd4b32b3d2951997b8b62c1b2"
+        },
+        {
+            "file": "constraint_level_analysis/constraint_density_summary.csv",
+            "size_bytes": 2643,
+            "sha256": "d72fa1b4b1ba1bb56252d8a35ec287750f6c502fb7171afd7ea93e302de737a8"
+        },
+        {
+            "file": "constraint_level_analysis/constraint_individual_results.csv",
+            "size_bytes": 706646,
+            "sha256": "156fcc55b474a3e52228f4b7554760c72d5cb42596dcb73d797e43181eadc950"
+        },
+        {
+            "file": "constraint_level_analysis/constraint_level_summary.csv",
+            "size_bytes": 1046,
+            "sha256": "230fc43469a261edd7684396d5a187519189647328a490124059e485b720e868"
+        },
+        {
+            "file": "constraint_level_analysis/preservation_constraint_tradeoff.png",
+            "size_bytes": 148856,
+            "sha256": "f190fe6ccbc79a27f6057b7c2a699232ca511e444de059368ddca54fa3b5e9aa"
+        },
+        {
+            "file": "e1_preservation/e1_density_preservation_summary.csv",
+            "size_bytes": 624,
+            "sha256": "efc88679017aae3830c5def4c88eb967e62a672fe0a0b259d893982cd0391bc9"
+        },
+        {
+            "file": "e1_preservation/e1_e5_preservation_comparison.csv",
+            "size_bytes": 533,
+            "sha256": "ac31f180592a2d34751f5d8c0f254f28bb07360106082de8acc091db221cab46"
+        },
+        {
+            "file": "e1_preservation/e1_individual_preservation_results.csv",
+            "size_bytes": 242974,
+            "sha256": "4bd22a4ccffd9caa71d23307c70e7181a56a1d4f05d4e1e3921ae83397a75d53"
+        },
+        {
+            "file": "e1_preservation/e1_mosaic_stage_summary.csv",
+            "size_bytes": 269,
+            "sha256": "6c4fa291a42cb198ad913abb00333a70813cedac6be4294c7afef053012d9584"
+        },
+        {
+            "file": "e1_preservation/e1_preservation_metadata.json",
+            "size_bytes": 780,
+            "sha256": "c8d33607224067309be1346f4ee4f5532e154db06b898d469e3b7738946a350b"
+        },
+        {
+            "file": "e1_preservation/e1_weighted_density_summary.csv",
+            "size_bytes": 182,
+            "sha256": "66cea15afd57c92f135f956b960558089eadb7f19e4a629b1005c27c24006e71"
+        }
+    ]
+}

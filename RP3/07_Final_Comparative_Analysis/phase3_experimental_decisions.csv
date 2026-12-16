@@ -1,0 +1,9 @@
+Experiment,Augmentation_Analysis,Detection_Evaluation,Seeds,Status,Purpose
+"E0, E1, E2",Completed,Completed,"42, 123, 2026",Completed,Repeated main experimental comparisons
+"E3, E4, E5",Completed,Completed,42,Completed,Fixed baseline and component ablations
+SAA-P50,Completed,Completed,42,Completed,Refined preservation-diversity assessment
+SAA-P70,Completed,Not performed,Not applicable,Deferred to semester 4,Intermediate threshold confirmation
+SAA-P80,Completed,Not performed,Not applicable,Deferred to semester 4,Intermediate threshold confirmation
+Non-adaptive P50,Not performed,Not performed,Not applicable,Deferred to semester 4,Isolate adaptive scaling at P50
+Additional P50 seeds,Existing analysis available,Not performed,"123, 2026 proposed",Deferred to semester 4,Assess refined methodology training variability
+Additional UAV dataset,Not performed,Not performed,Not applicable,Optional future work,Additional cross-domain generalisation assessment

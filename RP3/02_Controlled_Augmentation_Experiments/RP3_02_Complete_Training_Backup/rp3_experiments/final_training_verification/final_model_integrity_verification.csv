@@ -1,0 +1,7 @@
+Experiment,Completed_Epochs,Best_Weights_Verified,Last_Weights_Verified,Training_Losses_Finite,Resource_Records,Status
+E0,30,True,True,True,30,Passed
+E1,30,True,True,True,30,Passed
+E2,30,True,True,True,30,Passed
+E3,30,True,True,True,30,Passed
+E4,30,True,True,True,30,Passed
+E5,30,True,True,True,30,Passed

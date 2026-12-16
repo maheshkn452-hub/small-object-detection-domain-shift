@@ -1,0 +1,13 @@
+{
+  "experiment": "E0",
+  "protocol_sha256": "bf79071349540beda1a36874a4c5af441dd1dd02bed071e517cd7ebbcefa1ebb",
+  "visdrone_images": 8,
+  "coco_images": 8,
+  "total_images": 16,
+  "checkpoint_integrity_passed": true,
+  "prediction_integrity_passed": true,
+  "metric_compatibility_passed": true,
+  "formal_evaluation": false,
+  "model_training_performed": false,
+  "model_inference_performed": true
+}

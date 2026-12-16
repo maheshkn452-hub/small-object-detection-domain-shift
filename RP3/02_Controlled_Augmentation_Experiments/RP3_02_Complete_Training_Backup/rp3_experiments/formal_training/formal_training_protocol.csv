@@ -1,0 +1,7 @@
+Experiment,Trainer,Epochs,Resolution,Batch,Training_Fraction,Optimizer,Learning_Rate,Seed,Max_Det,Mosaic,GPU,Status
+E0,RP3PreservingControlTrainer,30,960,8,1.0,AdamW,0.001,42,900,0.0,0,Passed
+E1,DetectionTrainer,30,960,8,1.0,AdamW,0.001,42,900,1.0,0,Passed
+E2,RP3E2Trainer,30,960,8,1.0,AdamW,0.001,42,900,0.0,0,Passed
+E3,RP3E3Trainer,30,960,8,1.0,AdamW,0.001,42,900,0.0,0,Passed
+E4,RP3E4Trainer,30,960,8,1.0,AdamW,0.001,42,900,0.0,0,Passed
+E5,RP3E5Trainer,30,960,8,1.0,AdamW,0.001,42,900,0.0,0,Passed

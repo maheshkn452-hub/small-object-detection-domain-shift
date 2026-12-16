@@ -1,0 +1,3 @@
+Split,Images,Labels,Annotations,Readable_Images,Unreadable_Images,Filename_Correspondence,Status
+train,6471,6471,310186,6471,0,Passed,Passed
+val,548,548,35207,548,0,Passed,Passed

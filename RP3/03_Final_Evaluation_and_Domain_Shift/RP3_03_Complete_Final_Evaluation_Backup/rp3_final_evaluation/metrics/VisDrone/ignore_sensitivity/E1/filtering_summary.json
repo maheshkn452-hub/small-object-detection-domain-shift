@@ -1,0 +1,1 @@
+{"Experiment": "E1", "Original_Predictions": 371431, "Retained_Predictions": 339933, "Removed_Predictions": 31498, "Removed_Percentage": 8.480175321930588, "Affected_Images": 338, "Images_Without_Retained_Predictions": 0, "IoD_Threshold": 0.5, "Filtering_Runtime_Seconds": 2.0944652379994295}

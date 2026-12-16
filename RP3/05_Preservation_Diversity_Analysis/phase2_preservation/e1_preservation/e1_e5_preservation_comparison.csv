@@ -1,0 +1,6 @@
+Experiment,Retention_Pct,Preservation_Pct,Measurement,Difference_vs_E1_pp
+RP3-E1,55.310334976073136,32.35483179772873,Epoch-weighted controlled estimate,0.0
+RP3-E2,98.83579744303978,98.53939004356832,Existing quantitative evaluation,66.18455824583958
+RP3-E3,99.36790229269337,99.14648953646169,Existing quantitative evaluation,66.79165773873297
+RP3-E4,95.02178415827441,92.40054281837011,Existing quantitative evaluation,60.045711020641384
+RP3-E5,95.107492321977,60.24569673594743,Existing quantitative evaluation,27.890864938218705

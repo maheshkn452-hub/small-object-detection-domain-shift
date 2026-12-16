@@ -1,0 +1,7 @@
+Experiment,Configuration,Epochs,Peak_mAP_Epoch,Precision_at_Peak,Recall_at_Peak,mAP50_at_Peak,Peak_mAP50_95,Final_mAP50_95,Training_Time_Hours,Peak_Allocated_GPU_GB,Peak_Reserved_GPU_GB
+E0,Baseline control,30,12,0.50894,0.38892,0.40164,0.22448,0.1977,0.982,4.102,7.834
+E1,Conventional augmentation,30,30,0.56868,0.45892,0.47353,0.27479,0.27479,1.017,4.291,7.924
+E2,Proposed SAA,30,30,0.56739,0.43923,0.46481,0.26957,0.26957,0.9816,4.101,8.521
+E3,Without adaptive scaling,30,30,0.57235,0.44409,0.47071,0.27195,0.27195,1.0143,4.125,8.525
+E4,Without preservation constraints,30,29,0.57281,0.44483,0.46875,0.27234,0.27197,0.9601,4.101,8.521
+E5,Without both components,30,29,0.57904,0.43468,0.46997,0.27203,0.26969,0.9538,4.124,8.967

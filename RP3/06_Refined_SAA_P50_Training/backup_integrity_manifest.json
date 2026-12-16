@@ -1,0 +1,106 @@
+{
+    "SAA-P50_seed42/BoxF1_curve.png": {
+        "size_bytes": 254241,
+        "sha256": "2cff4b3d49e778be317dc72e9551c92a16d41daabfd2fe270a6231632dfb0f0a"
+    },
+    "SAA-P50_seed42/BoxPR_curve.png": {
+        "size_bytes": 263380,
+        "sha256": "7602ac22b18d9c8e959978098bb7f533484109eb7514a45c7d9c60c9e2b50d9c"
+    },
+    "SAA-P50_seed42/BoxP_curve.png": {
+        "size_bytes": 262145,
+        "sha256": "5229eda5ba8679c62cc2feae148331ba5a7ed36f2ef5c7b482d112515a64dbfe"
+    },
+    "SAA-P50_seed42/BoxR_curve.png": {
+        "size_bytes": 247371,
+        "sha256": "5709b73596c33c2bdfc05691da4a6f1c82dc35ff1619060de387e9ed1f2a9ac1"
+    },
+    "SAA-P50_seed42/args.yaml": {
+        "size_bytes": 1816,
+        "sha256": "fcdb5a08c6b07fd080b78c72486d1e63bbff5fbff4f18b4b65cc727aa623ff88"
+    },
+    "SAA-P50_seed42/confusion_matrix.png": {
+        "size_bytes": 217575,
+        "sha256": "80d2be4e25c6cf3b0ed96a7d3fa97895f0ebf7c77eb4a2567f34a187e463436c"
+    },
+    "SAA-P50_seed42/confusion_matrix_normalized.png": {
+        "size_bytes": 199702,
+        "sha256": "c7397698bf16bfb9130b87acafb35b57b2717c71fdb6076bf270a3449b40ff34"
+    },
+    "SAA-P50_seed42/labels.jpg": {
+        "size_bytes": 124691,
+        "sha256": "c0e6f8eb1dda77379a04e72be07ed9f8d2ad5658d176530a251c8af02960514f"
+    },
+    "SAA-P50_seed42/results.csv": {
+        "size_bytes": 3696,
+        "sha256": "5fe1f6b5db15951691a803b1f4a58aa6f4a54b6bacc74b67a1afb5a3c4a9e83d"
+    },
+    "SAA-P50_seed42/results.png": {
+        "size_bytes": 271528,
+        "sha256": "bf947bd625d2598b169f102fdf37b8ab55a31a8a425e04b3a001abec80bfffe8"
+    },
+    "SAA-P50_seed42/rp3_completion_record.json": {
+        "size_bytes": 1474,
+        "sha256": "fc4203490c3fe2ee70b01559909b594a3b3afea2574adc33cab6167a5ad3a62a"
+    },
+    "SAA-P50_seed42/rp3_epoch_resource_monitoring.csv": {
+        "size_bytes": 1000,
+        "sha256": "4f6d9b1dffe2764352045047a1c20091e78b480d1cf441a1f54a9cf60cb71d63"
+    },
+    "SAA-P50_seed42/rp3_initial_state_verification.json": {
+        "size_bytes": 345,
+        "sha256": "06376be6b8cbf8fddb323246a923e3faf5b888b33e0de5596c27144fdd19fa1d"
+    },
+    "SAA-P50_seed42/train_batch0.jpg": {
+        "size_bytes": 565589,
+        "sha256": "e8c6fb52e552e62f2de83ef7a58d177d8fcc32a1c9efbb877d7f0168a8cb7f0f"
+    },
+    "SAA-P50_seed42/train_batch1.jpg": {
+        "size_bytes": 482879,
+        "sha256": "680cb9e5bc5a5f71580ab227d3b10986f202a18b481711dd0272bcb6cdd9b2b7"
+    },
+    "SAA-P50_seed42/train_batch2.jpg": {
+        "size_bytes": 553442,
+        "sha256": "69a7d5645c54c95d2c597bad0a06fcc953c39a5f3cd35bdfa48916ca71df461a"
+    },
+    "SAA-P50_seed42/val_batch0_labels.jpg": {
+        "size_bytes": 508072,
+        "sha256": "33fa7b9ad70fb164503af27fb6e760e746954c609455ad887062b20374ed9b36"
+    },
+    "SAA-P50_seed42/val_batch0_pred.jpg": {
+        "size_bytes": 543656,
+        "sha256": "bc86228affded314717ef95a488e39ea4a8a247c5ca4b37364fa93b44e369300"
+    },
+    "SAA-P50_seed42/val_batch1_labels.jpg": {
+        "size_bytes": 534317,
+        "sha256": "5ce87cd620db0705810ed85c3b16471dc14f0838c6a7568136afa20a189612eb"
+    },
+    "SAA-P50_seed42/val_batch1_pred.jpg": {
+        "size_bytes": 577344,
+        "sha256": "98d92a2a5c7548bb3bc1ffcbb556358490a23ac4b089a74e8c1133d439fc1aa3"
+    },
+    "SAA-P50_seed42/val_batch2_labels.jpg": {
+        "size_bytes": 506984,
+        "sha256": "e86cb48c6aa4d897dd9bb1612ba764a7536c3d3b69d66f5373d03747d95feb14"
+    },
+    "SAA-P50_seed42/val_batch2_pred.jpg": {
+        "size_bytes": 545887,
+        "sha256": "4f5ea7742841fb1a65acdd7811035ff65fae21ead259f8c71e1189ed6013f868"
+    },
+    "SAA-P50_seed42/weights/best.pt": {
+        "size_bytes": 6521322,
+        "sha256": "6c9cd68424a0aaca13d5af35a5806431547e9b7cc7d14820ef6519c793f2bd40"
+    },
+    "SAA-P50_seed42/weights/last.pt": {
+        "size_bytes": 6521322,
+        "sha256": "7042565af8492f4efaea24ac71ddc2a73ef139042e6c589a1a3dc0f21c137900"
+    },
+    "configurations/refined_saa_configurations.json": {
+        "size_bytes": 1446,
+        "sha256": "e980212605fc62770ae9e037e0b59ff253e7190061dd75ff8a74d024e14d603a"
+    },
+    "configurations/refined_training_configurations.json": {
+        "size_bytes": 2630,
+        "sha256": "01ccbb6dc7b112d734676734e84c8ab2caf0713c982e33200bebc59f4f1ed214"
+    }
+}
