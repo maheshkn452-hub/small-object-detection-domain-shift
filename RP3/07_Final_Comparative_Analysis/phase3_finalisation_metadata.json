@@ -1,0 +1,46 @@
+{
+    "Research_Phase": "Phase 3 - Refined methodology",
+    "Task_3_1": {
+        "Status": "Completed within agreed RP3 scope",
+        "Selected_Variant": "SAA-P50",
+        "Seed": 42,
+        "Datasets": [
+            "VisDrone",
+            "COCO"
+        ]
+    },
+    "Task_3_2": {
+        "Status": "Completed",
+        "Experiments_Compared": 7,
+        "Evaluation_Records": 14,
+        "Comparative_Metric_Effects": 160,
+        "Fixed_Preservation_Baseline": "E3-P90",
+        "Matched_Nonadaptive_P50_Available": false
+    },
+    "Task_3_3": {
+        "Status": "Deferred experiments documented",
+        "Additional_Confirmation_Training_Performed": false,
+        "Deferred_Experiments": [
+            "SAA-P70 detection evaluation",
+            "SAA-P80 detection evaluation",
+            "Matched non-adaptive P50 baseline",
+            "Additional P50 random seeds"
+        ],
+        "Reason": "Prioritise completion of the scientific contribution, research conclusions and RP3 report before the submission deadline."
+    },
+    "Scope_Decision": {
+        "Agreed_By_Researcher": true,
+        "Supervisor_Approval_Confirmed": false,
+        "Submission_Deadline": "2026-12-11"
+    },
+    "Scientific_Claim_Limits": {
+        "P50_Optimality_Established": false,
+        "Consistent_Superiority_Over_E1_Established": false,
+        "Independent_Adaptive_Benefit_At_P50_Established": false,
+        "Statistical_Significance_Established": false,
+        "Scientific_Novelty_Finalised": false
+    },
+    "Phase_3_RP3_Scope_Status": "Finalised with confirmation experiments deferred",
+    "Additional_Training_Performed": false,
+    "Additional_Inference_Performed": false
+}

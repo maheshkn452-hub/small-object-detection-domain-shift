@@ -1,0 +1,23 @@
+{
+    "experiments": [
+        "E0",
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+    ],
+    "pretrained_weights_sha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+    "source_model_state_sha256": "78d1a16a41905b5fc0fbabff561bde960a76fe4c2b39b48a006820436447e5f1",
+    "gpu_quota_remaining_hours": 24.8,
+    "estimated_training_hours": 8.724,
+    "estimated_hours_with_margin": 13.086,
+    "training_images": 6471,
+    "validation_images": 548,
+    "epochs_per_experiment": 30,
+    "total_epochs": 180,
+    "max_det": 900,
+    "pilot_results_excluded": true,
+    "dataset_modified": false,
+    "training_started": false
+}

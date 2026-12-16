@@ -1,0 +1,10 @@
+Area,Expected_Size,Observed_Size,Passed
+100.0,small,small,True
+1023.0,small,small,True
+1023.9999999999999,small,small,True
+1024.0,medium,medium,True
+1025.0,medium,medium,True
+9215.0,medium,medium,True
+9215.999999999998,medium,medium,True
+9216.0,large,large,True
+10000.0,large,large,True

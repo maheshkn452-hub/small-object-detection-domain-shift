@@ -1,0 +1,13 @@
+Subset,Category_ID,Class_Name,Ground_Truth_Objects,Ground_Truth_Small,Ground_Truth_Medium,Ground_Truth_Large,Crowd_Annotations
+BBox_Small_Focused,1,person,6335,3206,2240,889,186
+BBox_Small_Focused,2,bicycle,226,88,98,40,1
+BBox_Small_Focused,3,car,1689,1005,544,140,14
+BBox_Small_Focused,4,motorcycle,212,54,89,69,4
+BBox_Small_Focused,6,bus,209,26,70,113,2
+BBox_Small_Focused,8,truck,297,81,133,83,1
+Original_Area_Small_Focused,1,person,7334,3206,2915,1213,208
+Original_Area_Small_Focused,2,bicycle,254,88,114,52,2
+Original_Area_Small_Focused,3,car,1753,1005,592,156,14
+Original_Area_Small_Focused,4,motorcycle,253,54,106,93,4
+Original_Area_Small_Focused,6,bus,229,26,71,132,2
+Original_Area_Small_Focused,8,truck,337,81,156,100,1

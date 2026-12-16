@@ -1,0 +1,3 @@
+Experiment,Dataset,Images_Processed,Raw_Detections,Valid_Detections,Clipped_Detections,Degenerate_Detections,Images_Without_Predictions,Maximum_Detections_Per_Image,Mean_Preprocess_ms,Mean_Inference_ms,Mean_Postprocess_ms,Mean_Pipeline_ms,Inference_Wall_Time_Seconds,Total_Runtime_Seconds,Peak_Allocated_GPU_GiB,Peak_Reserved_GPU_GiB
+E0,VisDrone,8,3844,3844,0,0,0,900,13.730624874995101,12.886667875022795,12.947583375023441,39.56487612504134,10.209354061999875,10.251727984999889,0.6203117370605469,1.02734375
+E0,COCO,8,3476,3476,0,0,0,900,4.385734250035966,13.528652499985583,1.2407151249931303,19.15510187501468,0.5766067179997663,0.6132481290001124,0.6203064918518066,1.02734375

@@ -1,0 +1,5 @@
+Experiment,Configuration,Adaptive_Scaling,Preservation_Constraints
+E2,Complete SAA,True,True
+E3,SAA without adaptive scaling,False,True
+E4,SAA without preservation constraints,True,False
+E5,SAA without both components,False,False

@@ -1,0 +1,7 @@
+Test,Expected_APsmall,Observed_APsmall,Expected_ARsmall,Observed_ARsmall,Passed
+Perfect prediction,1.0,0.9999999999999998,1.0,1.0,True
+Incorrect localisation,0.0,0.0,0.0,0.0,True
+Empty predictions,0.0,0.0,0.0,0.0,True
+High-confidence false positive,0.5,0.5,1.0,1.0,True
+False positive on negative image,0.5,0.5,1.0,1.0,True
+Lower-confidence duplicate detection,1.0,0.9999999999999998,1.0,1.0,True

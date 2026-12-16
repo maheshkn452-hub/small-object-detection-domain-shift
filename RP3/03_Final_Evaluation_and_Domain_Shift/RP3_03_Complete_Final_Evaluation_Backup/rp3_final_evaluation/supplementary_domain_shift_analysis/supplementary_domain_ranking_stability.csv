@@ -1,0 +1,6 @@
+Setting,Description,Source_Target_Spearman,Target_Rank_Spearman_vs_Primary,Target_Ranking_Unchanged,Retention_Ranking_Unchanged,Best_Target_Experiment,Best_Retention_Experiment
+S0,Primary reference,0.2571428571428572,1.0,True,True,E5,E5
+S1,Dense detection sensitivity,0.2571428571428572,1.0,True,True,E5,E5
+S2,VisDrone ignored-region sensitivity,0.2571428571428572,1.0,True,True,E5,E5
+S3,COCO bounding-box subset sensitivity,0.6,0.8285714285714287,False,False,E1,E2
+S4,COCO original-area subset sensitivity,0.6,0.8285714285714287,False,False,E1,E2

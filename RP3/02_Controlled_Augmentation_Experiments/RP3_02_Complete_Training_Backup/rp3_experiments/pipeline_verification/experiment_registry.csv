@@ -1,0 +1,7 @@
+Experiment,Trainer,Model,Image_Size,Epochs,Batch,Optimizer,Seed,Mosaic,Custom_SAA
+E0,RP3PreservingControlTrainer,yolov8n.pt,960,30,8,AdamW,42,0.0,False
+E1,DetectionTrainer,yolov8n.pt,960,30,8,AdamW,42,1.0,False
+E2,RP3E2Trainer,yolov8n.pt,960,30,8,AdamW,42,0.0,True
+E3,RP3E3Trainer,yolov8n.pt,960,30,8,AdamW,42,0.0,True
+E4,RP3E4Trainer,yolov8n.pt,960,30,8,AdamW,42,0.0,True
+E5,RP3E5Trainer,yolov8n.pt,960,30,8,AdamW,42,0.0,True

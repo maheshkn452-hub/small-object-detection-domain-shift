@@ -1,0 +1,23 @@
+{
+  "area_definition": "Original-resolution bounding-box area",
+  "small_area_upper_exclusive": 1024,
+  "medium_area_lower_inclusive": 1024,
+  "medium_area_upper_exclusive": 9216,
+  "large_area_lower_inclusive": 9216,
+  "crowd_annotations_excluded_from_statistics": true,
+  "ignored_regions_excluded_from_statistics": true,
+  "negative_images_included": true,
+  "undefined_small_object_ratio_for_empty_images": "NaN",
+  "small_object_ratio_density_thresholds": {
+    "low_upper_exclusive": 0.3,
+    "high_lower_inclusive": 0.8
+  },
+  "js_divergence_logarithm_base": 2,
+  "js_divergence_range": [
+    0,
+    1
+  ],
+  "visdrone_images": 548,
+  "coco_images": 5000,
+  "model_inference_performed": false
+}

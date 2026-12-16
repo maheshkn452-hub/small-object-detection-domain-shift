@@ -1,0 +1,7 @@
+Experiment,Validation_Images,Validation_Annotations,Augmentation,Dataset_Type,Sample_Equivalence,Status
+E0,548,35207,False,YOLODataset,Passed,Passed
+E1,548,35207,False,YOLODataset,Passed,Passed
+E2,548,35207,False,YOLODataset,Passed,Passed
+E3,548,35207,False,YOLODataset,Passed,Passed
+E4,548,35207,False,YOLODataset,Passed,Passed
+E5,548,35207,False,YOLODataset,Passed,Passed

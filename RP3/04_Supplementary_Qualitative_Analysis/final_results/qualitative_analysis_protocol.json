@@ -1,0 +1,92 @@
+{
+  "confidence_threshold": 0.25,
+  "iou_threshold": 0.5,
+  "small_area_upper_exclusive": 1024,
+  "selection_seed": 42,
+  "additional_detection_cap": null,
+  "visdrone_primary_ignore_filter": false,
+  "coco_crowd_handling": "Same-class IoD >= 0.5",
+  "classification_error": "Unmatched FP with wrong-class IoU >= 0.5",
+  "localisation_error": "Unmatched FP with same-class IoU >= 0.1 and < 0.5, after duplicate and classification checks",
+  "duplicate_error": "Unmatched FP with same-class IoU >= 0.5",
+  "selected_images": {
+    "VisDrone": {
+      "S1": [
+        454,
+        [
+          13,
+          16,
+          14
+        ]
+      ],
+      "S2": [
+        85,
+        [
+          26,
+          29,
+          34
+        ]
+      ],
+      "S3": [
+        41,
+        [
+          3,
+          4,
+          3
+        ]
+      ],
+      "S4": [
+        305,
+        [
+          6,
+          7,
+          7
+        ]
+      ]
+    },
+    "COCO": {
+      "S1": [
+        545100,
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "S2": [
+        88462,
+        [
+          6,
+          7,
+          9
+        ]
+      ],
+      "S3": [
+        33109,
+        [
+          1,
+          4,
+          3
+        ]
+      ],
+      "S4": [
+        513181,
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "selection_scope": "Illustrative success and failure cases",
+  "limitations": [
+    "Fixed-confidence analysis is not APsmall",
+    "Error subcategories are heuristic",
+    "Classification errors are a subset of false positives",
+    "Image selection is conditional, not representative",
+    "Image pixel hashes were not compared with Kaggle originals",
+    "Visual overlays omit correctly matched larger objects",
+    "Ignore-overlapping VisDrone predictions remain primary FPs"
+  ]
+}

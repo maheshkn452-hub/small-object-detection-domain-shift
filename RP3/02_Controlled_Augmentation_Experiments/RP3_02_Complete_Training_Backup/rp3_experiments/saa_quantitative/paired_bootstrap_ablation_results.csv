@@ -1,0 +1,26 @@
+Comparison,Contribution,Metric,Difference,CI_95_Lower,CI_95_Upper,Unit,CI_Excludes_Zero
+RP3-E2 vs RP3-E5,Complete SAA,Candidate_Preservation_pct,32.15484608242268,27.536797856204103,36.808891137908404,pp,True
+RP3-E2 vs RP3-E5,Complete SAA,Final_Preservation_pct,38.293693307620885,33.74173414057611,42.79639875075151,pp,True
+RP3-E2 vs RP3-E5,Complete SAA,Valid_Small_Retention_pct,3.7283051210627747,2.39159642926083,5.240137437728015,pp,True
+RP3-E2 vs RP3-E5,Complete SAA,Fallback_Rate_pct,22.77777777777778,19.333333333333332,26.333333333333332,pp,True
+RP3-E2 vs RP3-E5,Complete SAA,Mean_Execution_ms,1.4185480910398631,1.206483043979663,1.6344647754399877,ms,True
+RP3-E2 vs RP3-E3,Adaptive scaling with C3,Candidate_Preservation_pct,32.15484608242268,27.536797856204103,36.808891137908404,pp,True
+RP3-E2 vs RP3-E3,Adaptive scaling with C3,Final_Preservation_pct,-0.6070994928933686,-0.9520162408479279,-0.2936461992378671,pp,True
+RP3-E2 vs RP3-E3,Adaptive scaling with C3,Valid_Small_Retention_pct,-0.5321048496535923,-0.8592744841908463,-0.2430351610832585,pp,True
+RP3-E2 vs RP3-E3,Adaptive scaling with C3,Fallback_Rate_pct,-21.77777777777778,-24.444444444444443,-19.111111111111114,pp,True
+RP3-E2 vs RP3-E3,Adaptive scaling with C3,Mean_Execution_ms,-1.2907602655569566,-1.451037016081601,-1.1296306956662905,ms,True
+RP3-E2 vs RP3-E4,Preservation with C2,Candidate_Preservation_pct,0.0,0.0,0.0,pp,False
+RP3-E2 vs RP3-E4,Preservation with C2,Final_Preservation_pct,6.138847225198205,4.812778319807982,7.573695445077842,pp,True
+RP3-E2 vs RP3-E4,Preservation with C2,Valid_Small_Retention_pct,3.814013284765366,2.7409623847321516,4.999787754743437,pp,True
+RP3-E2 vs RP3-E4,Preservation with C2,Fallback_Rate_pct,22.77777777777778,19.333333333333332,26.333333333333332,pp,True
+RP3-E2 vs RP3-E4,Preservation with C2,Mean_Execution_ms,1.3736746810940934,1.1642006965419878,1.5883441567979286,ms,True
+RP3-E4 vs RP3-E5,Adaptive scaling without C3,Candidate_Preservation_pct,32.15484608242268,27.536797856204103,36.808891137908404,pp,True
+RP3-E4 vs RP3-E5,Adaptive scaling without C3,Final_Preservation_pct,32.15484608242268,27.536797856204103,36.808891137908404,pp,True
+RP3-E4 vs RP3-E5,Adaptive scaling without C3,Valid_Small_Retention_pct,-0.08570816370259138,-0.6588520500696137,0.5241289554111802,pp,False
+RP3-E4 vs RP3-E5,Adaptive scaling without C3,Fallback_Rate_pct,0.0,0.0,0.0,pp,False
+RP3-E4 vs RP3-E5,Adaptive scaling without C3,Mean_Execution_ms,0.044873409945769716,0.016532391910863645,0.07376540482143992,ms,True
+RP3-E3 vs RP3-E5,Preservation without C2,Candidate_Preservation_pct,0.0,0.0,0.0,pp,False
+RP3-E3 vs RP3-E5,Preservation without C2,Final_Preservation_pct,38.90079280051425,34.38502315177413,43.40548578812365,pp,True
+RP3-E3 vs RP3-E5,Preservation without C2,Valid_Small_Retention_pct,4.260409970716367,2.945165889298808,5.736894895080701,pp,True
+RP3-E3 vs RP3-E5,Preservation without C2,Fallback_Rate_pct,44.55555555555556,40.888888888888886,48.22499999999996,pp,True
+RP3-E3 vs RP3-E5,Preservation without C2,Mean_Execution_ms,2.7093083565968197,2.4861280167082853,2.9350720593904747,ms,True

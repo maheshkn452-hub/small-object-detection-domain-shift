@@ -1,0 +1,1 @@
+id,image_id,file_name,category_id,Class_Name,iscrowd,X,Y,Width,Height,Image_Width,Image_Height,Original_COCO_Area,BBox_Area,Clipped_BBox_Area,Finite_BBox,Positive_Dimensions,Valid_Original_Area,Negative_Coordinates,Out_Of_Bounds,Valid_After_Clipping,Area_Changed_After_Clipping,Original_Area_Size,BBox_Area_Size,Clipped_BBox_Area_Size

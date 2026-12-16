@@ -1,0 +1,21 @@
+{
+    "experiment": "RP3-E1",
+    "reference_images": 300,
+    "repetitions": 3,
+    "evaluations_per_condition": 900,
+    "total_evaluations": 1800,
+    "small_object_exposures_per_condition": 28002,
+    "small_area_threshold": 1024,
+    "minimum_visibility": 0.7,
+    "minimum_relative_area": 0.7225,
+    "mosaic_on_epochs": 20,
+    "mosaic_off_epochs": 10,
+    "weighted_retention_pct": 55.310334976073136,
+    "weighted_preservation_pct": 32.35483179772873,
+    "measurement_scope": "Original reference-image objects",
+    "donor_protocol": "Three distinct seeded donors from the 300-image reference sample, excluding the anchor",
+    "historical_training_replay": false,
+    "appearance_transforms_executed": false,
+    "model_training": false,
+    "model_inference": false
+}

@@ -1,0 +1,62 @@
+{
+    "SAA-P50": {
+        "small_area_threshold": 1024,
+        "low_density_threshold": 0.3,
+        "high_density_threshold": 0.8,
+        "low_density_scale": [
+            0.5,
+            1.5
+        ],
+        "medium_density_scale": [
+            0.85,
+            1.3
+        ],
+        "high_density_scale": [
+            1.0,
+            1.3
+        ],
+        "standard_scale": [
+            0.5,
+            1.5
+        ],
+        "min_retention": 0.5,
+        "min_visibility": 0.7,
+        "min_relative_area": 0.7225,
+        "translate": 0.1,
+        "input_size": 960,
+        "fallback": "identity",
+        "mosaic": 0.0,
+        "adaptive_scaling": true,
+        "preservation_constraints": true
+    },
+    "SAA-P80": {
+        "small_area_threshold": 1024,
+        "low_density_threshold": 0.3,
+        "high_density_threshold": 0.8,
+        "low_density_scale": [
+            0.5,
+            1.5
+        ],
+        "medium_density_scale": [
+            0.85,
+            1.3
+        ],
+        "high_density_scale": [
+            1.0,
+            1.3
+        ],
+        "standard_scale": [
+            0.5,
+            1.5
+        ],
+        "min_retention": 0.8,
+        "min_visibility": 0.7,
+        "min_relative_area": 0.7225,
+        "translate": 0.1,
+        "input_size": 960,
+        "fallback": "identity",
+        "mosaic": 0.0,
+        "adaptive_scaling": true,
+        "preservation_constraints": true
+    }
+}

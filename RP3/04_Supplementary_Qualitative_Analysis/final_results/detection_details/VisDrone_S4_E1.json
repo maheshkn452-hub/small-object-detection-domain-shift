@@ -1,0 +1,1486 @@
+[
+  {
+    "status": "TP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        266.4428405761719,
+        246.88978576660156,
+        59.95404052734375,
+        59.31028747558594
+      ],
+      "score": 0.8869636654853821
+    },
+    "ground_truth": {
+      "id": 17017,
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        266,
+        246,
+        61,
+        61
+      ],
+      "area": 3721,
+      "iscrowd": 0
+    },
+    "iou": 0.955627890083227,
+    "small": false
+  },
+  {
+    "status": "TP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        177.88845825195312,
+        316.930908203125,
+        61.77705383300781,
+        59.332244873046875
+      ],
+      "score": 0.8733860850334167
+    },
+    "ground_truth": {
+      "id": 17019,
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        178,
+        319,
+        62,
+        56
+      ],
+      "area": 3472,
+      "iscrowd": 0
+    },
+    "iou": 0.9373432402537963,
+    "small": false
+  },
+  {
+    "status": "TP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        981.5961303710938,
+        346.12249755859375,
+        61.41522216796875,
+        58.181915283203125
+      ],
+      "score": 0.8699659109115601
+    },
+    "ground_truth": {
+      "id": 16993,
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        982,
+        347,
+        60,
+        56
+      ],
+      "area": 3360,
+      "iscrowd": 0
+    },
+    "iou": 0.9403190541508754,
+    "small": false
+  },
+  {
+    "status": "TP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        184.996826171875,
+        673.7136840820312,
+        66.26963806152344,
+        65.8040771484375
+      ],
+      "score": 0.8688658475875854
+    },
+    "ground_truth": {
+      "id": 17005,
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        186,
+        674,
+        64,
+        65
+      ],
+      "area": 4160,
+      "iscrowd": 0
+    },
+    "iou": 0.9539506958099955,
+    "small": false
+  },
+  {
+    "status": "TP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        68.08821868896484,
+        672.94921875,
+        44.10968017578125,
+        78.97039794921875
+      ],
+      "score": 0.8663694858551025
+    },
+    "ground_truth": {
+      "id": 17009,
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        68,
+        674,
+        44,
+        78
+      ],
+      "area": 3432,
+      "iscrowd": 0
+    },
+    "iou": 0.979340178728248,
+    "small": false
+  },
+  {
+    "status": "TP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        129.70079040527344,
+        355.2171325683594,
+        49.408538818359375,
+        65.86721801757812
+      ],
+      "score": 0.8567877411842346
+    },
+    "ground_truth": {
+      "id": 17020,
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        131,
+        357,
+        49,
+        66
+      ],
+      "area": 3234,
+      "iscrowd": 0
+    },
+    "iou": 0.9053568771838676,
+    "small": false
+  },
+  {
+    "status": "TP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        922.9085083007812,
+        265.286376953125,
+        67.901611328125,
+        44.51123046875
+      ],
+      "score": 0.8538407683372498
+    },
+    "ground_truth": {
+      "id": 16995,
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        924,
+        268,
+        65,
+        39
+      ],
+      "area": 2535,
+      "iscrowd": 0
+    },
+    "iou": 0.8387417921347698,
+    "small": false
+  },
+  {
+    "status": "TP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        20.90290641784668,
+        325.35723876953125,
+        37.21121788024902,
+        58.916351318359375
+      ],
+      "score": 0.8520446419715881
+    },
+    "ground_truth": {
+      "id": 17021,
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        23,
+        325,
+        36,
+        58
+      ],
+      "area": 2088,
+      "iscrowd": 0
+    },
+    "iou": 0.8970874062439317,
+    "small": false
+  },
+  {
+    "status": "TP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        491.5787353515625,
+        137.2318878173828,
+        44.0941162109375,
+        65.73422241210938
+      ],
+      "score": 0.841785728931427
+    },
+    "ground_truth": {
+      "id": 17027,
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        492,
+        137,
+        45,
+        66
+      ],
+      "area": 2970,
+      "iscrowd": 0
+    },
+    "iou": 0.9576705721916322,
+    "small": false
+  },
+  {
+    "status": "TP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        14.0722074508667,
+        658.335205078125,
+        50.07931995391846,
+        76.85833740234375
+      ],
+      "score": 0.8305858373641968
+    },
+    "ground_truth": {
+      "id": 17010,
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        15,
+        661,
+        47,
+        70
+      ],
+      "area": 3290,
+      "iscrowd": 0
+    },
+    "iou": 0.8547645251654389,
+    "small": false
+  },
+  {
+    "status": "TP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        164.6344757080078,
+        565.9707641601562,
+        73.9757080078125,
+        48.54229736328125
+      ],
+      "score": 0.815864622592926
+    },
+    "ground_truth": {
+      "id": 17006,
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        164,
+        566,
+        73,
+        49
+      ],
+      "area": 3577,
+      "iscrowd": 0
+    },
+    "iou": 0.9599142957821887,
+    "small": false
+  },
+  {
+    "status": "TP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        1237.7589111328125,
+        568.883544921875,
+        74.943603515625,
+        33.32366943359375
+      ],
+      "score": 0.8075466156005859
+    },
+    "ground_truth": {
+      "id": 16990,
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        1237,
+        569,
+        76,
+        34
+      ],
+      "area": 2584,
+      "iscrowd": 0
+    },
+    "iou": 0.9598649475692569,
+    "small": false
+  },
+  {
+    "status": "TP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        943.8098754882812,
+        304.0920104980469,
+        64.00262451171875,
+        53.3538818359375
+      ],
+      "score": 0.80401611328125
+    },
+    "ground_truth": {
+      "id": 16994,
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        944,
+        305,
+        64,
+        52
+      ],
+      "area": 3328,
+      "iscrowd": 0
+    },
+    "iou": 0.9689626889981295,
+    "small": false
+  },
+  {
+    "status": "TP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        759.7383422851562,
+        142.59886169433594,
+        40.40576171875,
+        65.32740783691406
+      ],
+      "score": 0.7692596912384033
+    },
+    "ground_truth": {
+      "id": 17001,
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        762,
+        144,
+        38,
+        62
+      ],
+      "area": 2356,
+      "iscrowd": 0
+    },
+    "iou": 0.8925582361194707,
+    "small": false
+  },
+  {
+    "status": "TP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        1065.3773193359375,
+        126.22868347167969,
+        66.00146484375,
+        30.279861450195312
+      ],
+      "score": 0.7622084021568298
+    },
+    "ground_truth": {
+      "id": 16988,
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        1066,
+        124,
+        65,
+        32
+      ],
+      "area": 2080,
+      "iscrowd": 0
+    },
+    "iou": 0.9028431273968337,
+    "small": false
+  },
+  {
+    "status": "TP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        459.50286865234375,
+        104.172119140625,
+        27.297119140625,
+        59.02183532714844
+      ],
+      "score": 0.755249559879303
+    },
+    "ground_truth": {
+      "id": 17024,
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        459,
+        107,
+        27,
+        60
+      ],
+      "area": 1620,
+      "iscrowd": 0
+    },
+    "iou": 0.8546799917822336,
+    "small": false
+  },
+  {
+    "status": "TP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        1015.16357421875,
+        375.8941955566406,
+        61.651611328125,
+        57.29339599609375
+      ],
+      "score": 0.7068350315093994
+    },
+    "ground_truth": {
+      "id": 16992,
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        1016,
+        376,
+        60,
+        58
+      ],
+      "area": 3480,
+      "iscrowd": 0
+    },
+    "iou": 0.9581903787887491,
+    "small": false
+  },
+  {
+    "status": "TP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 4,
+      "bbox": [
+        96.46100616455078,
+        611.4519653320312,
+        26.64875030517578,
+        13.6912841796875
+      ],
+      "score": 0.7005914449691772
+    },
+    "ground_truth": {
+      "id": 17011,
+      "image_id": 305,
+      "category_id": 4,
+      "bbox": [
+        96,
+        613,
+        27,
+        12
+      ],
+      "area": 324,
+      "iscrowd": 0
+    },
+    "iou": 0.8598231983080082,
+    "small": true
+  },
+  {
+    "status": "TP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        925.8817138671875,
+        174.85006713867188,
+        37.36944580078125,
+        71.65087890625
+      ],
+      "score": 0.5601088404655457
+    },
+    "ground_truth": {
+      "id": 16998,
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        927,
+        177,
+        33,
+        67
+      ],
+      "area": 2211,
+      "iscrowd": 0
+    },
+    "iou": 0.8257537665666038,
+    "small": false
+  },
+  {
+    "status": "TP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        287.6378479003906,
+        207.6807861328125,
+        64.51168823242188,
+        50.642364501953125
+      ],
+      "score": 0.5544706583023071
+    },
+    "ground_truth": {
+      "id": 17016,
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        287,
+        208,
+        65,
+        50
+      ],
+      "area": 3250,
+      "iscrowd": 0
+    },
+    "iou": 0.9755043171969824,
+    "small": false
+  },
+  {
+    "status": "TP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 4,
+      "bbox": [
+        572.4771118164062,
+        59.32479476928711,
+        11.96502685546875,
+        26.216999053955078
+      ],
+      "score": 0.5262383818626404
+    },
+    "ground_truth": {
+      "id": 16975,
+      "image_id": 305,
+      "category_id": 4,
+      "bbox": [
+        572,
+        63,
+        12,
+        23
+      ],
+      "area": 276,
+      "iscrowd": 0
+    },
+    "iou": 0.7872526943088449,
+    "small": true
+  },
+  {
+    "status": "TP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 4,
+      "bbox": [
+        206.99545288085938,
+        631.663818359375,
+        26.748916625976562,
+        18.13067626953125
+      ],
+      "score": 0.5052934288978577
+    },
+    "ground_truth": {
+      "id": 17008,
+      "image_id": 305,
+      "category_id": 4,
+      "bbox": [
+        207,
+        634,
+        24,
+        11
+      ],
+      "area": 264,
+      "iscrowd": 0
+    },
+    "iou": 0.5443568926247582,
+    "small": true
+  },
+  {
+    "status": "TP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        832.0996704101562,
+        0.03748321533203125,
+        31.07745361328125,
+        36.323699951171875
+      ],
+      "score": 0.4995713233947754
+    },
+    "ground_truth": {
+      "id": 16978,
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        829,
+        1,
+        29,
+        32
+      ],
+      "area": 928,
+      "iscrowd": 0
+    },
+    "iou": 0.6749065161457186,
+    "small": true
+  },
+  {
+    "status": "TP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        1159.4342041015625,
+        470.6955261230469,
+        50.24609375,
+        69.11141967773438
+      ],
+      "score": 0.4588198959827423
+    },
+    "ground_truth": {
+      "id": 16991,
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        1160,
+        469,
+        48,
+        67
+      ],
+      "area": 3216,
+      "iscrowd": 0
+    },
+    "iou": 0.8820051735917602,
+    "small": false
+  },
+  {
+    "status": "TP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        673.1456909179688,
+        703.57958984375,
+        32.73553466796875,
+        58.9925537109375
+      ],
+      "score": 0.4030665457248688
+    },
+    "ground_truth": {
+      "id": 17002,
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        673,
+        704,
+        30,
+        60
+      ],
+      "area": 1800,
+      "iscrowd": 0
+    },
+    "iou": 0.8820234815899985,
+    "small": false
+  },
+  {
+    "status": "TP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 1,
+      "bbox": [
+        838.1438598632812,
+        61.070640563964844,
+        10.06817626953125,
+        18.401123046875
+      ],
+      "score": 0.3549938499927521
+    },
+    "ground_truth": {
+      "id": 16980,
+      "image_id": 305,
+      "category_id": 1,
+      "bbox": [
+        839,
+        61,
+        10,
+        20
+      ],
+      "area": 200,
+      "iscrowd": 0
+    },
+    "iou": 0.7856719112116953,
+    "small": true
+  },
+  {
+    "status": "TP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 1,
+      "bbox": [
+        1213.09814453125,
+        662.274169921875,
+        20.3875732421875,
+        13.3919677734375
+      ],
+      "score": 0.33613821864128113
+    },
+    "ground_truth": {
+      "id": 16989,
+      "image_id": 305,
+      "category_id": 1,
+      "bbox": [
+        1210,
+        664,
+        21,
+        12
+      ],
+      "area": 252,
+      "iscrowd": 0
+    },
+    "iou": 0.660518464724882,
+    "small": true
+  },
+  {
+    "status": "TP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 1,
+      "bbox": [
+        852.0880737304688,
+        60.37724304199219,
+        9.6741943359375,
+        16.152801513671875
+      ],
+      "score": 0.28305351734161377
+    },
+    "ground_truth": {
+      "id": 16979,
+      "image_id": 305,
+      "category_id": 1,
+      "bbox": [
+        852,
+        61,
+        11,
+        12
+      ],
+      "area": 132,
+      "iscrowd": 0
+    },
+    "iou": 0.6742577380142447,
+    "small": true
+  },
+  {
+    "status": "FP",
+    "error_type": "FP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        646.736572265625,
+        19.283153533935547,
+        63.95477294921875
+      ],
+      "score": 0.6747523546218872
+    },
+    "ignore_overlap": false,
+    "best_same_class_iou": 0.049377080399667095,
+    "best_wrong_class_iou": 0.0
+  },
+  {
+    "status": "FP",
+    "error_type": "FP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        337.6607360839844,
+        88.80992889404297,
+        75.86099243164062,
+        33.93134307861328
+      ],
+      "score": 0.6640669107437134
+    },
+    "ignore_overlap": false,
+    "best_same_class_iou": 0.0,
+    "best_wrong_class_iou": 0.0
+  },
+  {
+    "status": "FP",
+    "error_type": "FP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 4,
+      "bbox": [
+        95.82674407958984,
+        586.1658935546875,
+        29.710006713867188,
+        14.46893310546875
+      ],
+      "score": 0.529330849647522
+    },
+    "ignore_overlap": false,
+    "best_same_class_iou": 0.0,
+    "best_wrong_class_iou": 0.39779273908905066
+  },
+  {
+    "status": "FP",
+    "error_type": "FP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        315.2119445800781,
+        13.599404335021973,
+        69.07635498046875
+      ],
+      "score": 0.49540749192237854
+    },
+    "ignore_overlap": false,
+    "best_same_class_iou": 0.0,
+    "best_wrong_class_iou": 0.0
+  },
+  {
+    "status": "FP",
+    "error_type": "FP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        1304.6534423828125,
+        0.8267923593521118,
+        55.1732177734375,
+        39.357980132102966
+      ],
+      "score": 0.46681615710258484
+    },
+    "ignore_overlap": false,
+    "best_same_class_iou": 0.0,
+    "best_wrong_class_iou": 0.0
+  },
+  {
+    "status": "FP",
+    "error_type": "FP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 4,
+      "bbox": [
+        289.8420104980469,
+        83.70866394042969,
+        29.995513916015625,
+        17.73150634765625
+      ],
+      "score": 0.32903411984443665
+    },
+    "ignore_overlap": false,
+    "best_same_class_iou": 0.0,
+    "best_wrong_class_iou": 0.47380386790922907
+  },
+  {
+    "status": "FP",
+    "error_type": "LOCALISATION",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 1,
+      "bbox": [
+        907.31494140625,
+        299.2671203613281,
+        17.84637451171875,
+        12.97723388671875
+      ],
+      "score": 0.32151687145233154
+    },
+    "ignore_overlap": false,
+    "best_same_class_iou": 0.47496384388446683,
+    "best_wrong_class_iou": 0.003256550357230151
+  },
+  {
+    "status": "FP",
+    "error_type": "FP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 1,
+      "bbox": [
+        948.7680053710938,
+        49.42687225341797,
+        11.3558349609375,
+        13.733985900878906
+      ],
+      "score": 0.30887120962142944
+    },
+    "ignore_overlap": false,
+    "best_same_class_iou": 0.0,
+    "best_wrong_class_iou": 0.0
+  },
+  {
+    "status": "FP",
+    "error_type": "FP",
+    "prediction": {
+      "image_id": 305,
+      "category_id": 4,
+      "bbox": [
+        488.4424743652344,
+        141.1162109375,
+        16.49322509765625,
+        30.075286865234375
+      ],
+      "score": 0.27834680676460266
+    },
+    "ignore_overlap": false,
+    "best_same_class_iou": 0.0,
+    "best_wrong_class_iou": 0.25401255358101466
+  },
+  {
+    "status": "FN",
+    "ground_truth": {
+      "id": 16973,
+      "image_id": 305,
+      "category_id": 4,
+      "bbox": [
+        287,
+        10,
+        22,
+        11
+      ],
+      "area": 242,
+      "iscrowd": 0
+    },
+    "small": true
+  },
+  {
+    "status": "FN",
+    "ground_truth": {
+      "id": 16974,
+      "image_id": 305,
+      "category_id": 4,
+      "bbox": [
+        410,
+        29,
+        22,
+        16
+      ],
+      "area": 352,
+      "iscrowd": 0
+    },
+    "small": true
+  },
+  {
+    "status": "FN",
+    "ground_truth": {
+      "id": 16976,
+      "image_id": 305,
+      "category_id": 1,
+      "bbox": [
+        572,
+        65,
+        10,
+        17
+      ],
+      "area": 170,
+      "iscrowd": 0
+    },
+    "small": true
+  },
+  {
+    "status": "FN",
+    "ground_truth": {
+      "id": 16977,
+      "image_id": 305,
+      "category_id": 1,
+      "bbox": [
+        573,
+        60,
+        9,
+        17
+      ],
+      "area": 153,
+      "iscrowd": 0
+    },
+    "small": true
+  },
+  {
+    "status": "FN",
+    "ground_truth": {
+      "id": 16981,
+      "image_id": 305,
+      "category_id": 1,
+      "bbox": [
+        1107,
+        24,
+        11,
+        18
+      ],
+      "area": 198,
+      "iscrowd": 0
+    },
+    "small": true
+  },
+  {
+    "status": "FN",
+    "ground_truth": {
+      "id": 16982,
+      "image_id": 305,
+      "category_id": 4,
+      "bbox": [
+        1163,
+        18,
+        22,
+        27
+      ],
+      "area": 594,
+      "iscrowd": 0
+    },
+    "small": true
+  },
+  {
+    "status": "FN",
+    "ground_truth": {
+      "id": 16983,
+      "image_id": 305,
+      "category_id": 1,
+      "bbox": [
+        296,
+        87,
+        18,
+        14
+      ],
+      "area": 252,
+      "iscrowd": 0
+    },
+    "small": true
+  },
+  {
+    "status": "FN",
+    "ground_truth": {
+      "id": 16984,
+      "image_id": 305,
+      "category_id": 4,
+      "bbox": [
+        1275,
+        32,
+        18,
+        24
+      ],
+      "area": 432,
+      "iscrowd": 0
+    },
+    "small": true
+  },
+  {
+    "status": "FN",
+    "ground_truth": {
+      "id": 16985,
+      "image_id": 305,
+      "category_id": 4,
+      "bbox": [
+        1264,
+        56,
+        27,
+        10
+      ],
+      "area": 270,
+      "iscrowd": 0
+    },
+    "small": true
+  },
+  {
+    "status": "FN",
+    "ground_truth": {
+      "id": 16986,
+      "image_id": 305,
+      "category_id": 1,
+      "bbox": [
+        1321,
+        99,
+        19,
+        13
+      ],
+      "area": 247,
+      "iscrowd": 0
+    },
+    "small": true
+  },
+  {
+    "status": "FN",
+    "ground_truth": {
+      "id": 16987,
+      "image_id": 305,
+      "category_id": 1,
+      "bbox": [
+        1272,
+        97,
+        17,
+        11
+      ],
+      "area": 187,
+      "iscrowd": 0
+    },
+    "small": true
+  },
+  {
+    "status": "FN",
+    "ground_truth": {
+      "id": 16996,
+      "image_id": 305,
+      "category_id": 1,
+      "bbox": [
+        906,
+        301,
+        9,
+        10
+      ],
+      "area": 90,
+      "iscrowd": 0
+    },
+    "small": true
+  },
+  {
+    "status": "FN",
+    "ground_truth": {
+      "id": 16997,
+      "image_id": 305,
+      "category_id": 1,
+      "bbox": [
+        913,
+        300,
+        10,
+        11
+      ],
+      "area": 110,
+      "iscrowd": 0
+    },
+    "small": true
+  },
+  {
+    "status": "FN",
+    "ground_truth": {
+      "id": 16999,
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        888,
+        167,
+        34,
+        64
+      ],
+      "area": 2176,
+      "iscrowd": 0
+    },
+    "small": false
+  },
+  {
+    "status": "FN",
+    "ground_truth": {
+      "id": 17000,
+      "image_id": 305,
+      "category_id": 4,
+      "bbox": [
+        960,
+        226,
+        8,
+        19
+      ],
+      "area": 152,
+      "iscrowd": 0
+    },
+    "small": true
+  },
+  {
+    "status": "FN",
+    "ground_truth": {
+      "id": 17003,
+      "image_id": 305,
+      "category_id": 1,
+      "bbox": [
+        242,
+        736,
+        13,
+        11
+      ],
+      "area": 143,
+      "iscrowd": 0
+    },
+    "small": true
+  },
+  {
+    "status": "FN",
+    "ground_truth": {
+      "id": 17004,
+      "image_id": 305,
+      "category_id": 1,
+      "bbox": [
+        249,
+        746,
+        9,
+        11
+      ],
+      "area": 99,
+      "iscrowd": 0
+    },
+    "small": true
+  },
+  {
+    "status": "FN",
+    "ground_truth": {
+      "id": 17007,
+      "image_id": 305,
+      "category_id": 1,
+      "bbox": [
+        206,
+        636,
+        19,
+        13
+      ],
+      "area": 247,
+      "iscrowd": 0
+    },
+    "small": true
+  },
+  {
+    "status": "FN",
+    "ground_truth": {
+      "id": 17012,
+      "image_id": 305,
+      "category_id": 1,
+      "bbox": [
+        98,
+        614,
+        16,
+        10
+      ],
+      "area": 160,
+      "iscrowd": 0
+    },
+    "small": true
+  },
+  {
+    "status": "FN",
+    "ground_truth": {
+      "id": 17013,
+      "image_id": 305,
+      "category_id": 1,
+      "bbox": [
+        96,
+        588,
+        19,
+        9
+      ],
+      "area": 171,
+      "iscrowd": 0
+    },
+    "small": true
+  },
+  {
+    "status": "FN",
+    "ground_truth": {
+      "id": 17014,
+      "image_id": 305,
+      "category_id": 1,
+      "bbox": [
+        103,
+        592,
+        18,
+        9
+      ],
+      "area": 162,
+      "iscrowd": 0
+    },
+    "small": true
+  },
+  {
+    "status": "FN",
+    "ground_truth": {
+      "id": 17015,
+      "image_id": 305,
+      "category_id": 3,
+      "bbox": [
+        385,
+        241,
+        11,
+        13
+      ],
+      "area": 143,
+      "iscrowd": 0
+    },
+    "small": true
+  },
+  {
+    "status": "FN",
+    "ground_truth": {
+      "id": 17018,
+      "image_id": 305,
+      "category_id": 8,
+      "bbox": [
+        161,
+        243,
+        127,
+        130
+      ],
+      "area": 16510,
+      "iscrowd": 0
+    },
+    "small": false
+  },
+  {
+    "status": "FN",
+    "ground_truth": {
+      "id": 17022,
+      "image_id": 305,
+      "category_id": 4,
+      "bbox": [
+        159,
+        447,
+        25,
+        13
+      ],
+      "area": 325,
+      "iscrowd": 0
+    },
+    "small": true
+  },
+  {
+    "status": "FN",
+    "ground_truth": {
+      "id": 17023,
+      "image_id": 305,
+      "category_id": 1,
+      "bbox": [
+        163,
+        447,
+        15,
+        14
+      ],
+      "area": 210,
+      "iscrowd": 0
+    },
+    "small": true
+  },
+  {
+    "status": "FN",
+    "ground_truth": {
+      "id": 17025,
+      "image_id": 305,
+      "category_id": 1,
+      "bbox": [
+        497,
+        137,
+        8,
+        14
+      ],
+      "area": 112,
+      "iscrowd": 0
+    },
+    "small": true
+  },
+  {
+    "status": "FN",
+    "ground_truth": {
+      "id": 17026,
+      "image_id": 305,
+      "category_id": 1,
+      "bbox": [
+        483,
+        157,
+        6,
+        15
+      ],
+      "area": 90,
+      "iscrowd": 0
+    },
+    "small": true
+  },
+  {
+    "status": "FN",
+    "ground_truth": {
+      "id": 17028,
+      "image_id": 305,
+      "category_id": 1,
+      "bbox": [
+        490,
+        161,
+        7,
+        15
+      ],
+      "area": 105,
+      "iscrowd": 0
+    },
+    "small": true
+  },
+  {
+    "status": "FN",
+    "ground_truth": {
+      "id": 17029,
+      "image_id": 305,
+      "category_id": 1,
+      "bbox": [
+        491,
+        147,
+        9,
+        14
+      ],
+      "area": 126,
+      "iscrowd": 0
+    },
+    "small": true
+  },
+  {
+    "status": "FN",
+    "ground_truth": {
+      "id": 17030,
+      "image_id": 305,
+      "category_id": 1,
+      "bbox": [
+        497,
+        156,
+        8,
+        16
+      ],
+      "area": 128,
+      "iscrowd": 0
+    },
+    "small": true
+  }
+]

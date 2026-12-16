@@ -1,0 +1,6 @@
+Setting,Description,Source_Images,Target_Images,Source_MaxDet,Target_MaxDet,Source_Ignore_Filtering,Target_Population,Comparison_Type
+S0,Primary reference,548,5000,100,100,False,Full validation,Primary reference
+S1,Dense detection sensitivity,548,5000,900,900,False,Full validation,Symmetric sensitivity
+S2,VisDrone ignored-region sensitivity,548,5000,100,100,True,Full validation,Asymmetric sensitivity
+S3,COCO bounding-box subset sensitivity,548,1024,100,100,False,BBox small-focused,Asymmetric sensitivity
+S4,COCO original-area subset sensitivity,548,1231,100,100,False,Original-area small-focused,Asymmetric sensitivity

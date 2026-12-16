@@ -1,0 +1,58 @@
+Comparison,Contribution,Metric,Metric_Description,Treatment_Value,Reference_Value,Difference,Unit
+E1_minus_E0,Conventional augmentation,VisDrone_APsmall_pct,VisDrone APsmall,15.085443607491012,12.392786944711844,2.692656662779168,pp
+E1_minus_E0,Conventional augmentation,COCO_APsmall_pct,COCO APsmall,4.120730050317143,1.8240407591712269,2.2966892911459165,pp
+E1_minus_E0,Conventional augmentation,Cross_Domain_Retention_pct,Cross-domain retention,27.315935530532915,14.718567883954204,12.59736764657871,pp
+E1_minus_E0,Conventional augmentation,Domain_Gap_pp,Absolute domain gap,10.964713557173868,10.568746185540617,0.395967371633251,pp
+E2_minus_E0,Complete SAA versus no augmentation,VisDrone_APsmall_pct,VisDrone APsmall,14.59568451991039,12.392786944711844,2.2028975751985467,pp
+E2_minus_E0,Complete SAA versus no augmentation,COCO_APsmall_pct,COCO APsmall,4.010862370407461,1.8240407591712269,2.1868216112362338,pp
+E2_minus_E0,Complete SAA versus no augmentation,Cross_Domain_Retention_pct,Cross-domain retention,27.47978256817026,14.718567883954204,12.761214684216057,pp
+E2_minus_E0,Complete SAA versus no augmentation,Domain_Gap_pp,Absolute domain gap,10.584822149502928,10.568746185540617,0.01607596396231159,pp
+E2_minus_E1,Complete SAA versus conventional,VisDrone_APsmall_pct,VisDrone APsmall,14.59568451991039,15.085443607491012,-0.48975908758062126,pp
+E2_minus_E1,Complete SAA versus conventional,COCO_APsmall_pct,COCO APsmall,4.010862370407461,4.120730050317143,-0.10986767990968271,pp
+E2_minus_E1,Complete SAA versus conventional,Cross_Domain_Retention_pct,Cross-domain retention,27.47978256817026,27.315935530532915,0.1638470376373462,pp
+E2_minus_E1,Complete SAA versus conventional,Domain_Gap_pp,Absolute domain gap,10.584822149502928,10.964713557173868,-0.37989140767093943,pp
+E2_minus_E5,Complete SAA versus matched baseline,Candidate_Preservation_pct,Candidate preservation,92.40054281837013,60.24569673594743,32.154846082422694,pp
+E2_minus_E5,Complete SAA versus matched baseline,Final_Preservation_pct,Final preservation,98.53939004356832,60.24569673594743,38.293693307620885,pp
+E2_minus_E5,Complete SAA versus matched baseline,Valid_Small_Retention_pct,Valid small-object retention,98.83579744303978,95.107492321977,3.7283051210627747,pp
+E2_minus_E5,Complete SAA versus matched baseline,Fallback_Rate_pct,Identity fallback rate,22.77777777777778,0.0,22.77777777777778,pp
+E2_minus_E5,Complete SAA versus matched baseline,Mean_Execution_ms,Augmentation execution time,7.500640664400432,6.082092573360569,1.4185480910398631,ms
+E2_minus_E5,Complete SAA versus matched baseline,VisDrone_APsmall_pct,VisDrone APsmall,14.59568451991039,14.326867255925727,0.26881726398466377,pp
+E2_minus_E5,Complete SAA versus matched baseline,COCO_APsmall_pct,COCO APsmall,4.010862370407461,4.175553366304372,-0.16469099589691094,pp
+E2_minus_E5,Complete SAA versus matched baseline,Cross_Domain_Retention_pct,Cross-domain retention,27.47978256817026,29.144915575157043,-1.6651330069867818,pp
+E2_minus_E5,Complete SAA versus matched baseline,Domain_Gap_pp,Absolute domain gap,10.584822149502928,10.151313889621354,0.4335082598815738,pp
+E2_minus_E3,Adaptive scaling with preservation,Candidate_Preservation_pct,Candidate preservation,92.40054281837013,60.24569673594743,32.154846082422694,pp
+E2_minus_E3,Adaptive scaling with preservation,Final_Preservation_pct,Final preservation,98.53939004356832,99.14648953646169,-0.6070994928933686,pp
+E2_minus_E3,Adaptive scaling with preservation,Valid_Small_Retention_pct,Valid small-object retention,98.83579744303978,99.36790229269336,-0.5321048496535781,pp
+E2_minus_E3,Adaptive scaling with preservation,Fallback_Rate_pct,Identity fallback rate,22.77777777777778,44.55555555555556,-21.77777777777778,pp
+E2_minus_E3,Adaptive scaling with preservation,Mean_Execution_ms,Augmentation execution time,7.500640664400432,8.791400929957389,-1.2907602655569566,ms
+E2_minus_E3,Adaptive scaling with preservation,VisDrone_APsmall_pct,VisDrone APsmall,14.59568451991039,14.784923636162814,-0.1892391162524234,pp
+E2_minus_E3,Adaptive scaling with preservation,COCO_APsmall_pct,COCO APsmall,4.010862370407461,3.955439369875418,0.05542300053204263,pp
+E2_minus_E3,Adaptive scaling with preservation,Cross_Domain_Retention_pct,Cross-domain retention,27.47978256817026,26.753194451412046,0.7265881167582151,pp
+E2_minus_E3,Adaptive scaling with preservation,Domain_Gap_pp,Absolute domain gap,10.584822149502928,10.829484266287395,-0.24466211678446648,pp
+E2_minus_E4,Preservation with adaptive scaling,Candidate_Preservation_pct,Candidate preservation,92.40054281837013,92.40054281837013,0.0,pp
+E2_minus_E4,Preservation with adaptive scaling,Final_Preservation_pct,Final preservation,98.53939004356832,92.40054281837013,6.138847225198191,pp
+E2_minus_E4,Preservation with adaptive scaling,Valid_Small_Retention_pct,Valid small-object retention,98.83579744303978,95.0217841582744,3.8140132847653803,pp
+E2_minus_E4,Preservation with adaptive scaling,Fallback_Rate_pct,Identity fallback rate,22.77777777777778,0.0,22.77777777777778,pp
+E2_minus_E4,Preservation with adaptive scaling,Mean_Execution_ms,Augmentation execution time,7.500640664400432,6.126965983306339,1.3736746810940934,ms
+E2_minus_E4,Preservation with adaptive scaling,VisDrone_APsmall_pct,VisDrone APsmall,14.59568451991039,14.3974605946767,0.19822392523369103,pp
+E2_minus_E4,Preservation with adaptive scaling,COCO_APsmall_pct,COCO APsmall,4.010862370407461,4.005220686496493,0.005641683910967643,pp
+E2_minus_E4,Preservation with adaptive scaling,Cross_Domain_Retention_pct,Cross-domain retention,27.47978256817026,27.818938347901284,-0.33915577973102273,pp
+E2_minus_E4,Preservation with adaptive scaling,Domain_Gap_pp,Absolute domain gap,10.584822149502928,10.392239908180208,0.19258224132271984,pp
+E4_minus_E5,Adaptive scaling without preservation,Candidate_Preservation_pct,Candidate preservation,92.40054281837013,60.24569673594743,32.154846082422694,pp
+E4_minus_E5,Adaptive scaling without preservation,Final_Preservation_pct,Final preservation,92.40054281837013,60.24569673594743,32.154846082422694,pp
+E4_minus_E5,Adaptive scaling without preservation,Valid_Small_Retention_pct,Valid small-object retention,95.0217841582744,95.107492321977,-0.08570816370260559,pp
+E4_minus_E5,Adaptive scaling without preservation,Fallback_Rate_pct,Identity fallback rate,0.0,0.0,0.0,pp
+E4_minus_E5,Adaptive scaling without preservation,Mean_Execution_ms,Augmentation execution time,6.126965983306339,6.082092573360569,0.044873409945769716,ms
+E4_minus_E5,Adaptive scaling without preservation,VisDrone_APsmall_pct,VisDrone APsmall,14.3974605946767,14.326867255925727,0.07059333875097273,pp
+E4_minus_E5,Adaptive scaling without preservation,COCO_APsmall_pct,COCO APsmall,4.005220686496493,4.175553366304372,-0.17033267980787858,pp
+E4_minus_E5,Adaptive scaling without preservation,Cross_Domain_Retention_pct,Cross-domain retention,27.818938347901284,29.144915575157043,-1.325977227255759,pp
+E4_minus_E5,Adaptive scaling without preservation,Domain_Gap_pp,Absolute domain gap,10.392239908180208,10.151313889621354,0.24092601855885398,pp
+E3_minus_E5,Preservation without adaptive scaling,Candidate_Preservation_pct,Candidate preservation,60.24569673594743,60.24569673594743,0.0,pp
+E3_minus_E5,Preservation without adaptive scaling,Final_Preservation_pct,Final preservation,99.14648953646169,60.24569673594743,38.90079280051425,pp
+E3_minus_E5,Preservation without adaptive scaling,Valid_Small_Retention_pct,Valid small-object retention,99.36790229269336,95.107492321977,4.260409970716353,pp
+E3_minus_E5,Preservation without adaptive scaling,Fallback_Rate_pct,Identity fallback rate,44.55555555555556,0.0,44.55555555555556,pp
+E3_minus_E5,Preservation without adaptive scaling,Mean_Execution_ms,Augmentation execution time,8.791400929957389,6.082092573360569,2.7093083565968197,ms
+E3_minus_E5,Preservation without adaptive scaling,VisDrone_APsmall_pct,VisDrone APsmall,14.784923636162814,14.326867255925727,0.45805638023708717,pp
+E3_minus_E5,Preservation without adaptive scaling,COCO_APsmall_pct,COCO APsmall,3.955439369875418,4.175553366304372,-0.22011399642895357,pp
+E3_minus_E5,Preservation without adaptive scaling,Cross_Domain_Retention_pct,Cross-domain retention,26.753194451412046,29.144915575157043,-2.391721123744997,pp
+E3_minus_E5,Preservation without adaptive scaling,Domain_Gap_pp,Absolute domain gap,10.829484266287395,10.151313889621354,0.6781703766660403,pp

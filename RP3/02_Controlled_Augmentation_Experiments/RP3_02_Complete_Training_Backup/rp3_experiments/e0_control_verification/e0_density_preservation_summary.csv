@@ -1,0 +1,4 @@
+Density_Group,Images,Original_Objects,Original_Small_Objects,Default_Objects,Corrected_Objects,Recovered_Objects,Recovered_Small_Objects,Recovered_Non_Small_Objects,Default_Retention_Percent,Corrected_Retention_Percent
+Low,1593,46430,6542,46425,46430,5,5,0,99.98923110058152,100.0
+Medium,3247,165899,99208,165465,165899,434,434,0,99.7383950475892,100.0
+High,1631,97857,87491,97091,97857,766,766,0,99.21722513463523,100.0

@@ -1,0 +1,3 @@
+Setting,Max_Detections,Ground_Truth_Objects,APsmall,Expected_ARsmall,Observed_ARsmall,Passed
+Primary,100,120,0.8316831683168316,0.8333333333333334,0.8333333333333334,True
+Dense,900,120,1.0,1.0,1.0,True

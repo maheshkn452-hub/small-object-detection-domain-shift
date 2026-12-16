@@ -1,0 +1,22 @@
+{
+    "reference_images": 300,
+    "evaluations_per_configuration": 900,
+    "total_reconstructed_evaluations": 4500,
+    "constraint_levels": {
+        "E4-Unconstrained": null,
+        "SAA-P50": 0.5,
+        "SAA-P70": 0.7,
+        "SAA-P80": 0.8,
+        "E2-P90": 0.9
+    },
+    "minimum_visibility": 0.7,
+    "minimum_relative_area": 0.7225,
+    "adaptive_scaling": true,
+    "fallback": "identity",
+    "measurement_method": "Reconstruction from existing matched E2 and E4 candidate transformation records",
+    "original_e2_reproduced": true,
+    "original_e4_reproduced": true,
+    "additional_augmentation": false,
+    "model_training": false,
+    "model_inference": false
+}

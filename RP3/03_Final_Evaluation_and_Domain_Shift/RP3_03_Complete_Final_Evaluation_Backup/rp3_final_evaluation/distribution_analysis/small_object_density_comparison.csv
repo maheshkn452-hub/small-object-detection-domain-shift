@@ -1,0 +1,5 @@
+Small_Object_Density_Group,VisDrone_Images,COCO_Images,VisDrone_Percentage,COCO_Percentage
+No target objects,0,2032,0.0,40.64
+Low,62,2234,11.313868613138686,44.68
+Medium,332,499,60.58394160583942,9.98
+High,154,235,28.102189781021895,4.7

@@ -1,0 +1,4 @@
+SHA256,Split,Images,Annotation_Counts,Annotations_Identical,Status
+094db39c7c57e6d9686f823ab72a5ee92d57dc874d08428b3a01e66ad0c91ccc,train,9999950_00000_d_0000079.jpg | 9999950_00000_d_10000080.jpg,"[9, 9]",False,Requires review
+0bea9d13456e6aa7a92ad1af21a89960eb66916855ed8a2c3d0371b1d7d37bd0,val,0000022_00000_d_0000004.jpg | 0000023_00000_d_0000008.jpg,"[41, 38]",False,Requires review
+382de736b27ad4b54466c5c65cec1bbe5d369a8a735605b5ba68fcf285c28067,train,0000239_06450_d_0000017.jpg | 0000239_06950_d_0000018.jpg,"[38, 26]",False,Requires review

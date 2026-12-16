@@ -1,0 +1,30 @@
+{
+    "dataset": "COCO2017-val-small-focused",
+    "images": 1231,
+    "categories": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8
+    ],
+    "small_area_threshold": 1024,
+    "max_detections": 100,
+    "models": {
+        "E0": {
+            "imgsz": 640,
+            "valid_predictions": 273490,
+            "AP50_95": 0.028595231912263205,
+            "AP50": 0.061496717740520845,
+            "APsmall": 0.03193051055009312
+        },
+        "E1": {
+            "imgsz": 960,
+            "valid_predictions": 314329,
+            "AP50_95": 0.031080147763703655,
+            "AP50": 0.06487600956141767,
+            "APsmall": 0.042762703505317426
+        }
+    }
+}

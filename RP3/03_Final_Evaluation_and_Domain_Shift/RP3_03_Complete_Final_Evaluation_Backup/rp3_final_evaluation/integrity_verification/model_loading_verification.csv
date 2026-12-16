@@ -1,0 +1,7 @@
+Experiment,Task,Architecture,Classes,Parameters,Module_Count,Class_Mapping_Verified,Architecture_Verified,Finite_Parameters,Loading_Status
+E0,detect,DetectionModel,6,3139218,226,True,True,True,PASSED
+E1,detect,DetectionModel,6,3139218,226,True,True,True,PASSED
+E2,detect,DetectionModel,6,3139218,226,True,True,True,PASSED
+E3,detect,DetectionModel,6,3139218,226,True,True,True,PASSED
+E4,detect,DetectionModel,6,3139218,226,True,True,True,PASSED
+E5,detect,DetectionModel,6,3139218,226,True,True,True,PASSED

@@ -1,0 +1,9 @@
+{
+    "Initial_Model_SHA256": "ec78e4e076190544a45eb73eab57b1b5fbc0228ed9fbdac54510776a56ec8af7",
+    "Training_Image_List_SHA256": "62f89708a34f65534c111d183de324540726c0b67a30ed178d775d3aba92d1d2",
+    "Training_Images": 6471,
+    "Validation_Images": 548,
+    "Training_Batches": 809,
+    "AMP_Active": true,
+    "Minimum_Preservation": 0.5
+}
